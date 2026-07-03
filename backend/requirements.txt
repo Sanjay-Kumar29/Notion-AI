@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+mcp>=1.0.0
+httpx
+pandas
+python-dotenv
+openai
+anthropic
+google-generativeai
